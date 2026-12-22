@@ -1,4 +1,5 @@
 module.exports = {
+ favicon: "tonkago-96.png",
  title: "TonkaGo", tagline: "CMS documentation",
  url: "https://tonkago.github.io", baseUrl: "/TonkaGoDocs/",
  trailingSlash: true, onBrokenLinks:"throw",
