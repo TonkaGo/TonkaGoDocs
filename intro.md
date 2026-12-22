@@ -15,6 +15,8 @@ each page point to the exact revision used for this build.
   and [manage structured objects](Core/data-objects.md).
 - [Editables](Core/editables.md) covers the fields editors change directly
   on the page. [Bricks](Core/bricks.md) explains reusable content blocks.
+- [Properties](Core/properties.md), [team notes](Core/notes.md),
+  [scheduled publishing](Core/scheduling.md) and [cron jobs](Core/cron-jobs.md).
 - [Roles and workspaces](Core/permissions.md), [deployment](Core/deployment.md)
   and [upgrades](Core/updates.md) cover operations.
 - [Controllers](Core/controllers.md), [extension contracts](Core/bundles.md),

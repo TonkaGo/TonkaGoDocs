@@ -9,5 +9,9 @@
   "AI/guide": "Provider selector without credentials.",
   "Newsletter/guide": "Draft campaign without real recipients.",
   "SEO/guide": "Site selector and audit results.",
-  "Skeleton/guide": "First login after a clean installation."
+  "Skeleton/guide": "First login after a clean installation.",
+  "Core/properties": "Inherited navigation root and local override.",
+  "Core/notes": "Notes overview filtered by type and element.",
+  "Core/scheduling": "A future publication with a pinned revision.",
+  "Core/cron-jobs": "Registered jobs and recent runs without sensitive log data."
 }
