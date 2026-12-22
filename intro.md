@@ -19,6 +19,9 @@ each page point to the exact revision used for this build.
   [scheduled publishing](Core/scheduling.md) and [cron jobs](Core/cron-jobs.md).
 - [Roles and workspaces](Core/permissions.md), [deployment](Core/deployment.md)
   and [upgrades](Core/updates.md) cover operations.
+- [Build a catalog and contact form](Core/template-cookbook.md), browse
+  [template helpers](Core/template-helpers.md), configure [forms](Core/forms.md)
+  and create [email templates](Core/emails.md).
 - [Controllers](Core/controllers.md), [extension contracts](Core/bundles.md),
   [events](Core/events.md) and [Studio controls](Studio/sdk-ui.md) cover development.
 
