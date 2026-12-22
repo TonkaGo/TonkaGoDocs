@@ -22,6 +22,10 @@ each page point to the exact revision used for this build.
 - [Build a catalog and contact form](Core/template-cookbook.md), browse
   [template helpers](Core/template-helpers.md), configure [forms](Core/forms.md)
   and create [email templates](Core/emails.md).
+- [Start a Vite theme with SCSS and JavaScript](Skeleton/frontend.md),
+  [build a bundle](Core/bundles.md#build-a-first-bundle), create a
+  [brick](Core/bricks.md#install-a-project-brick) or try the
+  [Foundation Inky example](Core/emails.md#complete-dispatch-source).
 - [Controllers](Core/controllers.md), [extension contracts](Core/bundles.md),
   [events](Core/events.md) and [Studio controls](Studio/sdk-ui.md) cover development.
 
