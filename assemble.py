@@ -1,5 +1,5 @@
 """Assemble public Markdown only. No executable code is loaded from sources."""
-import json, re, subprocess, sys
+import json, re, subprocess, sys, posixpath
 from pathlib import Path
 from urllib.parse import quote
 
@@ -38,15 +38,29 @@ for section, (repo, folder) in sources.items():
             if url.startswith(("http:", "https:", "#","mailto:")):
                 return match.group()
             part,sep,fragment=url.partition("#")
-            source=(Path(name).parent / part).as_posix()
+            source=posixpath.normpath((Path(name).parent / part).as_posix())
             resolved=files.get(source,root+quote(source))
             return label+"("+resolved+sep+fragment+")"
         # Process prose only. Preserve Markdown inline and fenced code examples.
-        parts = re.split(r"(```[^\n]*\n[\s\S]*?\n```|~~~[^\n]*\n[\s\S]*?\n~~~|`[^`\n]+`)", text)
-        for i in range(0,len(parts),2):
-            value=re.sub(r"(!?\[[^\]\n]*\])\(([^()\s]+)\)",link,parts[i])
-            parts[i]=re.sub(r"<img\b[^>]*>","> Screenshot pending",value,flags=re.I)
-        text="".join(parts)
+        lines=[]
+        fence=None
+        for line in text.splitlines(keepends=True):
+            block=re.match(r"^ {0,3}(`{3,}|~{3,})",line)
+            if block:
+                if not fence:
+                    fence=block[1]
+                elif block[1].startswith(fence):
+                    fence=None
+            elif not fence:
+                def inline(m):
+                    if m[1]:
+                        return link(m)
+                    if m[0].lower().startswith("<img"):
+                        return "> Screenshot pending"
+                    return m[0]
+                line=re.sub(r"`[^`\n]+`|(!?\[[^\]\n]*\])\(([^()\s]+)\)|<img\b[^>]*>",inline,line,flags=re.I)
+            lines.append(line)
+        text="".join(lines)
         if name=="docs/editables.md":
             assert text.count("<img")==git("show","HEAD:"+name).count("<img"),"Missing HTML example"
         slot=screens.get(section+"/"+Path(path).stem)
