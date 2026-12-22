@@ -134,5 +134,21 @@
         "caption": "Choose the website before entering its analytics and verification settings."
       }
     ]
+  },
+  "Studio/guide": {
+    "Colour styles": [
+      {
+        "file": "Studio-colour-styles.png",
+        "caption": "Colour styles on the profile page. Acme is an example of a company style from config/studio.yaml."
+      }
+    ]
+  },
+  "Core/error-handling": {
+    "10. Logging": [
+      {
+        "file": "Core-error-log.png",
+        "caption": "The error log shows the cause and the affected endpoint without request data."
+      }
+    ]
   }
 }
