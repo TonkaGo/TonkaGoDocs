@@ -41,8 +41,14 @@ for section, (repo, folder) in sources.items():
             source=(Path(name).parent / part).as_posix()
             resolved=files.get(source,root+quote(source))
             return label+"("+resolved+sep+fragment+")"
-        text=re.sub(r"(!?\[[^\]\n]*\])\(([^()\s]+)\)",link,text)
-        text=re.sub(r"<img\b[^>]*>","> Screenshot pending",text,flags=re.I)
+        # Process prose only. Preserve Markdown inline and fenced code examples.
+        parts = re.split(r"(```[^\n]*\n[\s\S]*?\n```|~~~[^\n]*\n[\s\S]*?\n~~~|`[^`\n]+`)", text)
+        for i in range(0,len(parts),2):
+            value=re.sub(r"(!?\[[^\]\n]*\])\(([^()\s]+)\)",link,parts[i])
+            parts[i]=re.sub(r"<img\b[^>]*>","> Screenshot pending",value,flags=re.I)
+        text="".join(parts)
+        if name=="docs/editables.md":
+            assert text.count("<img")==git("show","HEAD:"+name).count("<img"),"Missing HTML example"
         slot=screens.get(section+"/"+Path(path).stem)
         if slot:
             text+="\n\n> Screenshot pending — "+slot
