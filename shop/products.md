@@ -16,4 +16,9 @@ A product with a stock value cannot be sold below zero. With stock 0 it is
 shown as sold out. Leave the field empty if you do not count the stock.
 Variants such as sizes are child objects with their own price and stock.
 
+## Reviews
+
+Signed-in customers can rate a product once, after the order is paid or shipped.
+New reviews wait under **Shop → Reviews** until you publish them.
+
 [Shop overview](guide.md)
