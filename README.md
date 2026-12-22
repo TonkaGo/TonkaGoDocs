@@ -10,6 +10,8 @@ excluded. Only the independently written public guides in `shop.md` and `shop/` 
 Place approved PNG files in `static/screens/<section>-<page>.png`.
 The assembler displays the screenshot after the introduction and retains a
 placeholder for missing images. Capture the English demo with fictional data.
+Always use Studio light mode for the demo and all manual screenshots.
+Check both the workspace and embedded bundle before capturing.
 Review every frame for credentials, identifiers and personal information before publishing.
 
 Use `figures.json` for additional examples under exact level-two headings.
