@@ -1,0 +1,30 @@
+{
+  "Core": [
+    "TonkaGoCore",
+    "tonkago"
+  ],
+  "Studio": [
+    "TonkaGoStudio",
+    "TonkaGoStudio"
+  ],
+  "Skeleton": [
+    "skeleton",
+    "skeleton"
+  ],
+  "Bricks": [
+    "TonkaGoBricks",
+    "TonkaGoBricks"
+  ],
+  "AI": [
+    "TonkaGoAI",
+    "TonkaGoAI"
+  ],
+  "SEO": [
+    "TonkaGoSEO",
+    "TonkaGoSEO"
+  ],
+  "Newsletter": [
+    "TonkaGoNewsletter",
+    "TonkaGoNewsletter"
+  ]
+}

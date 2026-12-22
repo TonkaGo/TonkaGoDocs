@@ -1,0 +1,28 @@
+---
+slug: /
+title: TonkaGo manual
+---
+
+# TonkaGo CMS
+
+**0.2 beta** · Use the guides for your role. The repository links on
+each page point to the exact revision used for this build.
+
+## Start here
+
+- [Install a project](Skeleton/guide.md) and open the [Studio](Studio/guide.md).
+- [Create documents](Core/documents.md), add [assets](Core/assets.md)
+  and [manage structured objects](Core/data-objects.md).
+- [Editables](Core/editables.md) covers the fields editors change directly
+  on the page. [Bricks](Core/bricks.md) explains reusable content blocks.
+- [Roles and workspaces](Core/permissions.md), [deployment](Core/deployment.md)
+  and [upgrades](Core/updates.md) cover operations.
+- [Controllers](Core/controllers.md), [extension contracts](Core/bundles.md),
+  [events](Core/events.md) and [Studio controls](Studio/sdk-ui.md) cover development.
+
+## Extensions
+
+[AI](AI/guide.md) · [Newsletter](Newsletter/guide.md) · [SEO](SEO/guide.md) · [Shop](Shop/guide.md)
+
+The illustrations are reserved for the reviewed demo. No test credentials,
+private repository contents or live customer data are imported.

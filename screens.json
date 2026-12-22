@@ -1,0 +1,13 @@
+{
+  "Core/editables": "Edit mode showing text, link, image and area markers on the same document.",
+  "Core/documents": "Language tree and linked English counterpart.",
+  "Core/assets": "Asset grid and thumbnail preview.",
+  "Core/data-objects": "Product class and object editor.",
+  "Core/permissions": "A restricted role and its two workspace paths.",
+  "Studio/guide": "Dashboard, sidebar and open tabs.",
+  "Bricks/guide": "Brick chooser and insertion line.",
+  "AI/guide": "Provider selector without credentials.",
+  "Newsletter/guide": "Draft campaign without real recipients.",
+  "SEO/guide": "Site selector and audit results.",
+  "Skeleton/guide": "First login after a clean installation."
+}

@@ -1,0 +1,5 @@
+:root{--ifm-color-primary:#744619;--ifm-link-color:#824c13;--ifm-heading-color:#39281a;--ifm-font-family-base:system-ui,sans-serif}
+[data-theme=dark]{--ifm-color-primary:#f2b705;--ifm-link-color:#ffd45a;--ifm-heading-color:#fff4dd}
+.navbar{border-top:4px solid #f2b705}
+.navbar__title{letter-spacing:-.03em}
+blockquote{border-left:4px solid #f2b705}
