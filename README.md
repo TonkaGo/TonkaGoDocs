@@ -6,8 +6,11 @@ This Docusaurus project assembles English Markdown from the public repositories
 listed in `sources.json`. Edit the original guide in its own repository.
 Each page records the exact source revision. The private Shop module is
 excluded. Only the independently written public overview in `shop.md` is built.
-Screenshots are deferred until the demo is approved. `screens.json` maps
-planned captures to manual pages. Update the list as captures are approved.
+`screens.json` maps manual pages to English screenshot descriptions.
+Place approved PNG files in `static/screens/<section>-<page>.png`.
+The assembler displays the screenshot after the introduction and retains a
+placeholder for missing images. Capture the English demo with fictional data.
+Review every frame for credentials, identifiers and personal information before publishing.
 
 ## Build
 

@@ -65,7 +65,14 @@ for section, (repo, folder) in sources.items():
             assert text.count("<img")==git("show","HEAD:"+name).count("<img"),"Missing HTML example"
         slot=screens.get(section+"/"+Path(path).stem)
         if slot:
-            text+="\n\n> Screenshot pending — "+slot
+            image = Path("static/screens") / (section + "-" + Path(path).stem + ".png")
+            if image.is_file():
+                figure = f"![{slot}](/screens/{image.name})"
+                # Insert after the introduction, before the first section.
+                intro, heading, rest = text.partition("\n## ")
+                text = intro.rstrip() + "\n\n" + figure + "\n" + heading + rest
+            else:
+                text+="\n\n> Screenshot pending — "+slot
         text+="\n\n[Source · "+repo+" · "+sha[:7]+"]("+root+name+")\n"
         (dest/path).write_text(text)
 for slot in screens:

@@ -1,8 +1,8 @@
 {
-  "Core/editables": "Edit mode showing text, link, image and area markers on the same document.",
-  "Core/documents": "Language tree and linked English counterpart.",
-  "Core/assets": "Asset grid and thumbnail preview.",
-  "Core/data-objects": "Product class and object editor.",
+  "Core/editables": "The English homepage in Studio with editable text, a link and a cover image.",
+  "Core/documents": "The Language panel links the English homepage to its German counterpart.",
+  "Core/assets": "The asset grid shows image previews, paths, file sizes and usage.",
+  "Core/data-objects": "The Employee editor shows the English biography, photo reference and shared fields.",
   "Core/permissions": "A restricted role and its two workspace paths.",
   "Studio/guide": "Dashboard, sidebar and open tabs.",
   "Bricks/guide": "Brick chooser and insertion line.",
@@ -13,5 +13,7 @@
   "Core/properties": "Inherited navigation root and local override.",
   "Core/notes": "Notes overview filtered by type and element.",
   "Core/scheduling": "A future publication with a pinned revision.",
-  "Core/cron-jobs": "Registered jobs and recent runs without sensitive log data."
+  "Core/cron-jobs": "Registered jobs and recent runs without sensitive log data.",
+  "Core/emails": "Dispatch in Studio with a lake photograph, two columns and a test sender.",
+  "Core/template-cookbook": "The team page renders two published Employee objects with photos, roles and biographies."
 }
