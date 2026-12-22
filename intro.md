@@ -12,6 +12,12 @@ Use **Search** in the top bar or press **Ctrl+K** (**⌘K** on macOS).
 Try `SMTP`, `pagination` or `Inky`. Select a result to open its section.
 The manual and its search terms are in English.
 
+## Explore the Studio
+
+- [![English field guide open in the Studio editor](/screens/Core-field-guide.png)Edit a page](Core/editables.md)
+- [![Asset grid with Alpine Journal photographs](/screens/Core-assets.png)Browse the media library](Core/assets.md)
+- [![Employee profile with a portrait and biography](/screens/Core-data-objects.png)Manage structured content](Core/data-objects.md)
+
 ## Start here
 
 - [Install a project](Skeleton/guide.md) and open the [Studio](Studio/guide.md).
@@ -36,6 +42,3 @@ The manual and its search terms are in English.
 ## Extensions
 
 [AI](AI/guide.md) · [Newsletter](Newsletter/guide.md) · [SEO](SEO/guide.md) · [Shop](Shop/guide.md)
-
-The illustrations are reserved for the reviewed demo. No test credentials,
-private repository contents or live customer data are imported.

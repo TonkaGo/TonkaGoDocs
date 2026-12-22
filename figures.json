@@ -1,0 +1,138 @@
+{
+  "AI/guide": {
+    "Features": [
+      {
+        "file": "AI-page-builder.png",
+        "caption": "Choose the output language and tone before generating a page. The example brief describes a sunrise walk."
+      }
+    ],
+    "Translating pages and trees": [
+      {
+        "file": "AI-translation.png",
+        "caption": "Check the source path and target language before choosing translation or a copy without AI."
+      }
+    ]
+  },
+  "Core/documents": {
+    "Draft, version, published": [
+      {
+        "file": "Core-versions.png",
+        "caption": "Select a revision to inspect its preview before restoring anything."
+      }
+    ]
+  },
+  "Core/assets": {
+    "Edit images": [
+      {
+        "file": "Core-crop.png",
+        "caption": "Check the crop and output dimensions before saving a new asset version."
+      }
+    ]
+  },
+  "Core/editables": {
+    "Editable methods": [
+      {
+        "file": "Core-field-guide.png",
+        "caption": "The field guide uses text, a link and a cover image in its opening section."
+      }
+    ],
+    "Placement": [
+      {
+        "file": "Core-markers.png",
+        "caption": "Use Show editables to locate named fields on a rendered page."
+      }
+    ],
+    "Selection": [
+      {
+        "file": "Core-choices.png",
+        "caption": "The walking guide combines a date, a distance, a checkbox and a terrain selector."
+      }
+    ],
+    "Image": [
+      {
+        "file": "Core-image-options.png",
+        "caption": "Open the image menu to replace a photograph or find its asset in the tree."
+      },
+      {
+        "file": "Core-hotspots.png",
+        "caption": "Choose Markers and hotspots to place interactive regions on the image."
+      }
+    ],
+    "Link": [
+      {
+        "file": "Core-link.png",
+        "caption": "Edit the link text and destination independently. Here the button opens the English lake walk."
+      }
+    ],
+    "Presentation in the studio (editor comparison)": [
+      {
+        "file": "Core-relations.png",
+        "caption": "A single relation points to a route object. The list below links two documents above the gallery."
+      }
+    ]
+  },
+  "Core/emails": {
+    "Creating a template": [
+      {
+        "file": "Core-welcome.png",
+        "caption": "The welcome email uses a short introduction, a signature and a highlighted note."
+      }
+    ],
+    "Sending an email": [
+      {
+        "file": "Core-confirmation.png",
+        "caption": "The confirmation draft uses the same layout with a different subject and message. The recipient is empty."
+      }
+    ],
+    "Optional Foundation Inky v2 templates": [
+      {
+        "file": "Core-columns.png",
+        "caption": "The Dispatch layout pairs a short article with a highlighted field tip in a second column."
+      }
+    ]
+  },
+  "Newsletter/guide": {
+    "Sending a campaign": [
+      {
+        "file": "Newsletter-consent.png",
+        "caption": "The demo finds four matching objects. All four lack confirmed consent, so none can receive this campaign."
+      },
+      {
+        "file": "Newsletter-schedule.png",
+        "caption": "Simulated preview with four eligible recipients. Choose a future time and check the list before scheduling. No campaign was queued."
+      },
+      {
+        "file": "Newsletter-results.png",
+        "caption": "Simulated campaign results. The first example shows three sent messages and one skipped message. No mail was sent."
+      }
+    ]
+  },
+  "Newsletter/email-templates": {
+    "Your own recipient fields": [
+      {
+        "file": "Newsletter-reader.png",
+        "caption": "The email field holds the address. The edition field lets editors select one group of readers."
+      }
+    ],
+    "Steps": [
+      {
+        "file": "Newsletter-audience.png",
+        "caption": "The Walking folder contains four fictional reader objects. Publication alone does not establish consent."
+      }
+    ]
+  },
+  "SEO/guide": {
+    "SEO check": [
+      {
+        "file": "SEO-metadata.png",
+        "caption": "Inspect the title, description, canonical URL and robots directive in the document sidebar."
+      }
+    ],
+    "Analytics": [
+      {
+        "file": "SEO-analytics.png",
+        "caption": "Choose the website before entering its analytics and verification settings."
+      }
+    ]
+  }
+}

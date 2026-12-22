@@ -3,3 +3,21 @@
 .navbar{border-top:4px solid #f2b705}
 .navbar__title{letter-spacing:-.03em}
 blockquote{border-left:4px solid #f2b705}
+
+#explore-the-studio + ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+#explore-the-studio + ul li { margin: 0; }
+#explore-the-studio + ul a { display: block; font-weight: 600; }
+#explore-the-studio + ul img {
+  display: block;
+  width: 100%;
+  margin-bottom: .5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: .6rem;
+}
+#explore-the-studio + ul a:is(:hover, :focus-visible) img { border-color: #d89416; }

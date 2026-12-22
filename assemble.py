@@ -6,6 +6,36 @@ from urllib.parse import quote
 local = "--local" in sys.argv
 sources = json.loads(Path("sources.json").read_text())
 screens = json.loads(Path("screens.json").read_text())
+figures = json.loads(Path("figures.json").read_text())
+
+
+def illustrate(text, page):
+    sections = figures.get(page, {})
+    if not sections:
+        return text
+    # Match only headings outside fenced template and code examples.
+    pending = set(sections)
+    result = []
+    inside = False
+    for line in text.splitlines(keepends=True):
+        result.append(line)
+        if line.lstrip().startswith(("```", "~~~")):
+            inside = not inside
+        heading = line[3:].strip()
+        if inside or not line.startswith("## ") or heading not in pending:
+            continue
+        pending.remove(heading)
+        for figure in sections[heading]:
+            file = figure["file"]
+            if not (Path("static/screens") / file).is_file():
+                raise ValueError(f"Missing screenshot {file}")
+            caption = figure["caption"]
+            result.append(f"\n{caption}\n\n![{caption}](/screens/{file})\n")
+    if pending:
+        raise ValueError(f"Missing headings in {page} {sorted(pending)}")
+    return "".join(result)
+
+
 target = Path("docs")
 target.mkdir(exist_ok=True)
 for f in target.glob("*/*.md"):
@@ -13,6 +43,8 @@ for f in target.glob("*/*.md"):
 (target / "intro.md").write_text(Path("intro.md").read_text())
 (target / "Shop").mkdir(exist_ok=True)
 (target / "Shop/guide.md").write_text(Path("shop.md").read_text())
+for guide in Path("shop").glob("*.md"):
+    (target / "Shop" / guide.name).write_text(guide.read_text())
 for section, (repo, folder) in sources.items():
     src = Path("..") / folder if local else Path("sources") / repo
     if not local and src.exists():
@@ -63,7 +95,9 @@ for section, (repo, folder) in sources.items():
         text="".join(lines)
         if name=="docs/editables.md":
             assert text.count("<img")==git("show","HEAD:"+name).count("<img"),"Missing HTML example"
-        slot=screens.get(section+"/"+Path(path).stem)
+        page = section + "/" + Path(path).stem
+        text = illustrate(text, page)
+        slot = screens.get(page)
         if slot:
             image = Path("static/screens") / (section + "-" + Path(path).stem + ".png")
             if image.is_file():
@@ -75,6 +109,6 @@ for section, (repo, folder) in sources.items():
                 text+="\n\n> Screenshot pending — "+slot
         text+="\n\n[Source · "+repo+" · "+sha[:7]+"]("+root+name+")\n"
         (dest/path).write_text(text)
-for slot in screens:
+for slot in set(screens) | set(figures):
     assert (target/(slot+".md")).exists(),slot
 print(len(list(target.rglob("*.md"))),"manual pages")
