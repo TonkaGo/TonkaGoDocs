@@ -4,8 +4,8 @@
 
 This Docusaurus project assembles English Markdown from the public repositories
 listed in `sources.json`. Edit the original guide in its own repository.
-Each page records the exact source revision. The private Shop module is
-excluded. Only the independently written public guides in `shop.md` and `shop/` are built.
+Each page records the exact source revision. The Shop pages are
+written here, in `shop.md` and `shop/`, and link to the public Shop repository for technical details.
 `screens.json` maps manual pages to English screenshot descriptions.
 Place approved PNG files in `static/screens/<section>-<page>.png`.
 The assembler displays the screenshot after the introduction and retains a

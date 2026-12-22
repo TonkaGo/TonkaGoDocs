@@ -5,9 +5,23 @@ title: Shop overview
 
 # Shop
 
-Open **Shop** in Studio and choose a section. The extension is distributed
-separately. Ask the project owner for installation access and the store
-assigned to your account.
+The [Shop bundle](https://github.com/TonkaGo/TonkaGoShop) adds a catalog, cart, checkout, orders and rental to a
+TonkaGo website. Open **Shop** in Studio and choose a section.
+
+## Install
+
+1. A developer adds the bundle to the project and rebuilds it. See the [installation guide](https://github.com/TonkaGo/TonkaGoShop/blob/main/README.md).
+2. Open **Shop → Setup** as an administrator and choose **Install**. This creates the classes, folders, shop pages and mail documents in every language of the website, with standard payment, shipping and tax settings. Existing content stays as it is.
+3. Add products and publish them.
+
+The catalog appears in the navigation of the website. Its place follows the page tree in Studio.
+
+## Uninstall
+
+**Shop → Setup → Remove pages** deletes only the shop pages and mail documents.
+Products, orders, customers, classes and bricks stay. Delete them yourself if you
+no longer need them, and check first how long you have to keep the orders.
+Then a developer removes the bundle from the project.
 
 ## Set up a test purchase
 
@@ -19,5 +33,5 @@ assigned to your account.
 
 Grant shop administration only to trusted operators. Check access with a
 restricted account before inviting editors. Keep product editing separate
-from order and customer access. Detailed installation contracts ship with
-the private module.
+from order and customer access. Developers find the values for their own
+templates in the [template contracts](https://github.com/TonkaGo/TonkaGoShop/blob/main/docs/contracts.md).
