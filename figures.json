@@ -121,6 +121,14 @@
       }
     ]
   },
+  "PIM/guide": {
+    "Import a file": [
+      {
+        "file": "PIM-import.png",
+        "caption": "The check shows which rows are new and why a row has a problem."
+      }
+    ]
+  },
   "SEO/guide": {
     "SEO check": [
       {
