@@ -18,6 +18,15 @@ Use a clean checkout for online builds. Pushes to main and scheduled daily
 builds refresh GitHub Pages. Pull requests only build. The Pages deployment
 job has no repository write permission.
 
+## Search
+
+The production build creates a local English full-text index with the
+public pages under `/TonkaGoDocs/`. The browser downloads the index and
+searches locally. To verify a release, serve the production build and
+search for `SMTP` and `pagination`. Check that the results open the relevant
+section inside the project base path. The development server does not
+generate the production index.
+
 ## Versions
 
 The current manual tracks the beta branches. For a release, assemble from

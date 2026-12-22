@@ -8,6 +8,10 @@ title: TonkaGo manual
 **0.2 beta** · Use the guides for your role. The repository links on
 each page point to the exact revision used for this build.
 
+Use **Search** in the top bar or press **Ctrl+K** (**⌘K** on macOS).
+Try `SMTP`, `pagination` or `Inky`. Select a result to open its section.
+The manual and its search terms are in English.
+
 ## Start here
 
 - [Install a project](Skeleton/guide.md) and open the [Studio](Studio/guide.md).
