@@ -113,6 +113,11 @@ for section, (repo, folder) in sources.items():
         if path == "guide.md":
             text = "---\nsidebar_position: 0\n---\n\n" + text
         (dest/path).write_text(text)
+# The address of a section alone opens its guide.
+for section in sources:
+    page = Path("static") / section / "index.html"
+    page.parent.mkdir(exist_ok=True)
+    page.write_text(f'<!doctype html><meta charset="utf-8"><title>{section}</title><meta http-equiv="refresh" content="0;url=guide/"><a href="guide/">{section}</a>\n')
 for slot in set(screens) | set(figures):
     assert (target/(slot+".md")).exists(),slot
 print(len(list(target.rglob("*.md"))),"manual pages")
