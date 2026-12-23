@@ -70,6 +70,12 @@ for section, (repo, folder) in sources.items():
         def link(match):
             label,url=match.groups()
             if label.startswith("!"):
+                image = posixpath.normpath((Path(name).parent / url).as_posix())
+                if re.fullmatch(r"docs/images/[a-zA-Z0-9_-]+[.]png",image):
+                    git("cat-file", "-e", "HEAD:"+image)
+                    return label+"(https://raw.githubusercontent.com/TonkaGo/"+repo+"/"+sha+"/"+image+")"
+                if re.fullmatch(r"https://raw[.]githubusercontent[.]com/TonkaGo/[a-zA-Z0-9_-]+/[a-f0-9]{40}/docs/images/[a-zA-Z0-9_-]+[.]png",url):
+                    return match.group()
                 return "> Screenshot pending — "+label[2:-1]
             if url.startswith(("http:", "https:", "#","mailto:")):
                 return match.group()

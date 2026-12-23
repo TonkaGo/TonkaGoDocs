@@ -21,6 +21,17 @@ The assembler checks heading names and files. Keep the three linked previews
 in `intro.md` synchronized with the manual. The delivery schedule and results
 examples use simulated browser responses without any live campaign.
 
+## Editorial and form guides
+
+[Form builder](https://tonkago.github.io/TonkaGoDocs/Forms/usage/) ·
+[Page checks](https://tonkago.github.io/TonkaGoDocs/Studio/editor-checks/)
+
+![Page checks in Studio](https://raw.githubusercontent.com/TonkaGo/TonkaGoStudio/417b0993d0c3fc814eb91e0d86141c158634d5ac/docs/images/page-quality.png)
+
+Keep the original PNG in the source repository under `docs/images/`.
+The assembler links these screenshots at the exact source commit. The
+central manual needs no duplicate upload for these images.
+
 ## Build
 
 Use Node 22, Python 3 and Git. Run `npm ci --ignore-scripts`, then

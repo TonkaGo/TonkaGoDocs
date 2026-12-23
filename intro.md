@@ -18,6 +18,12 @@ The manual and its search terms are in English.
 - [![Asset grid with Alpine Journal photographs](/screens/Core-assets.png)Browse the media library](Core/assets.md)
 - [![Employee profile with a portrait and biography](/screens/Core-data-objects.png)Manage structured content](Core/data-objects.md)
 
+## Editorial tools
+
+- [Check page links and empty fields](Studio/editor-checks.md) before publishing.
+- [Plan a release](Core/scheduling.md) and [request a review](Core/notes.md).
+- [Design a form in Studio](Forms/usage.md) or [use the Go API directly](Core/forms.md).
+
 ## Start here
 
 - [Install a project](Skeleton/guide.md) and open the [Studio](Studio/guide.md).
