@@ -20,5 +20,6 @@
   "AI/images": "The asset editor shows an image prompt above the original lake photograph. Review a generated preview before saving a version.",
   "AI/automations": "A disabled flow loads a page, drafts a teaser and keeps the result in the run log for review.",
   "AI/permissions": "Separate permissions for translation, page checks, images, automations and code in the role editor.",
-  "Newsletter/email-templates": "An email document with a subject, test sender and editable message for the Walking edition."
+  "Newsletter/email-templates": "An email document with a subject, test sender and editable message for the Walking edition.",
+  "AI/assets": "Suggested texts for a photograph in two languages. The answer in this picture is simulated. Only the ticked texts are saved."
 }

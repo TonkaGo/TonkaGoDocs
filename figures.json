@@ -18,6 +18,20 @@
       {
         "file": "Core-versions.png",
         "caption": "Select a revision to inspect its preview before restoring anything."
+      },
+      {
+        "file": "Core-compare.png",
+        "caption": "Compare two versions side by side. The list below names every changed field, here a new headline and link."
+      },
+      {
+        "file": "Core-share-link.png",
+        "caption": "A time-limited link shows a draft without an account. This one ends on a chosen date and asks for a password."
+      }
+    ],
+    "Link language trees": [
+      {
+        "file": "Core-translation-status.png",
+        "caption": "The translation status lists pages that nobody has checked and translations whose source changed afterwards."
       }
     ]
   },
@@ -26,6 +40,24 @@
       {
         "file": "Core-crop.png",
         "caption": "Check the crop and output dimensions before saving a new asset version."
+      }
+    ],
+    "Licences": [
+      {
+        "file": "Core-licences.png",
+        "caption": "Texts, copyright and licence of a photograph. Studio reminds you before the licence ends."
+      }
+    ],
+    "Duplicates": [
+      {
+        "file": "Core-duplicates.png",
+        "caption": "The filter shows files with identical content in different places."
+      }
+    ],
+    "Filter and edit several assets": [
+      {
+        "file": "Core-asset-filter.png",
+        "caption": "Find images without an alt text and save the filter for the next time."
       }
     ]
   },
@@ -127,6 +159,18 @@
         "file": "PIM-import.png",
         "caption": "The check shows which rows are new and why a row has a problem."
       }
+    ],
+    "Create variants": [
+      {
+        "file": "PIM-variants.png",
+        "caption": "Choose the values of each option. The list shows which variants exist and which are created."
+      }
+    ],
+    "Output channels": [
+      {
+        "file": "PIM-channels.png",
+        "caption": "A channel names the fields that a catalogue needs. The list shows what is missing before the export."
+      }
     ]
   },
   "SEO/guide": {
@@ -156,6 +200,18 @@
       {
         "file": "Core-error-log.png",
         "caption": "The error log shows the cause and the affected endpoint without request data."
+      }
+    ]
+  },
+  "Core/data-objects": {
+    "Filter and edit several objects": [
+      {
+        "file": "Core-object-filter.png",
+        "caption": "A class and a field condition find products with a low stock. The filter can be saved under a name."
+      },
+      {
+        "file": "Core-bulk-edit.png",
+        "caption": "Set one field for three selected products in a single step."
       }
     ]
   }

@@ -19,6 +19,7 @@ bundle as it is, unless the text says that a developer has to add something.
 | Sell abroad | Countries, currencies and tax rates | [Below](#several-countries-and-currencies) |
 | Let customers collect orders | Pickup and payment on pickup | [Shipping](shipping.md) |
 | Place products in any page | Three bricks | [Below](#products-inside-your-pages) |
+| Use your own design | Colours, bricks or templates | [Build your own layout](custom-layout.md) |
 
 The product types carry German keys in the product form: `kauf` is a sale,
 `vermietung` a rental and `leistung` a service.
@@ -76,10 +77,9 @@ A travel report can therefore end with the matching equipment.
 
 ## Your own design
 
-The shop follows the colours of the website. For a different layout, a developer puts
-a template with the same path into the project. It replaces the page of the
-bundle and survives updates. The
-[template contracts](https://github.com/TonkaGo/TonkaGoShop/blob/main/docs/contracts.md) list the available values.
+The shop follows the colours of the website. You can also place products in any page, write your
+own bricks or replace whole shop pages. [Build your own layout](custom-layout.md) shows each way with
+a tested example.
 
 ## Card and TWINT
 

@@ -12,6 +12,7 @@ TonkaGo website. Open **Shop** in Studio and choose a section.
 
 - [What you can build](what-you-can-build.md) shows examples from variants to trade prices.
 - [What customers see](storefront.md) goes through every shop page.
+- [Build your own layout](custom-layout.md) has examples with bricks, colours and templates.
 
 ## Install
 
