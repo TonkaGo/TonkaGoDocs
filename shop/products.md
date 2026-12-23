@@ -16,6 +16,8 @@ is missing, check its publication.
 
 A product with a stock value cannot be sold below zero. With stock 0 it is
 shown as sold out. Leave the field empty if you do not count the stock.
+Choose the number in the stock column to correct it. With [several locations](locations.md),
+the dialog lists all of them.
 Variants such as sizes are child objects. They take over the values of the product
 that you leave empty, including the stock.
 

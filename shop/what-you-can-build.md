@@ -17,6 +17,8 @@ bundle as it is, unless the text says that a developer has to add something.
 | Sell gift vouchers | Product type **voucher** | [Gift vouchers](vouchers.md) |
 | Offer trade prices | Customer group, discount and payment method | [Below](#prices-for-trade-customers) |
 | Sell abroad | Countries, currencies and tax rates | [Below](#several-countries-and-currencies) |
+| Keep a small shop simple | Switch off features | [Features on and off](features.md) |
+| Sell from several branches | Stock, delivery area and pickup for each location | [Several locations](locations.md) |
 | Let customers collect orders | Pickup and payment on pickup | [Shipping](shipping.md) |
 | Place products in any page | Three bricks | [Below](#products-inside-your-pages) |
 | Use your own design | Colours, bricks or templates | [Build your own layout](custom-layout.md) |
@@ -71,6 +73,12 @@ A discount applies to all products. A price list for each customer is not includ
 
 The rates are not updated automatically. Clarify with your tax adviser which taxes apply abroad.
 
+## Size of the shop
+
+The product page, the cart and the checkout stay fast with many products. The catalog page reads all products
+for its filters. On a developer machine it took about 0.1 seconds with 500 products and 1 second with 5,000.
+Above that, plan a search service of your own.
+
 ## Products inside your pages
 
 Editors place the bricks **shop-product-list**, **shop-add-to-cart** and **shop-cart** on any page.
@@ -93,6 +101,7 @@ developer connects one with a contract of yours, as described in
 - a ready connection to a payment service
 - credit notes and return labels
 - QR-IBAN with a structured reference
+- splitting one order between locations
 - passwords for customer accounts, sign-in works by mail link
 - several independent shops in one installation
 

@@ -623,6 +623,11 @@ appears in the language of the visitor. See
 - **The PDF invoice** has a fixed layout. The invoice as a web page can be replaced.
 - **Online payments** such as card, PayPal, iDEAL or TWINT need a [payment service](payments.md) that you connect.
 
+## Features and locations
+
+Hide parts that are switched off with [`.Controller.Features`](features.md#in-your-own-templates).
+In a shop with several locations, show [`.Controller.Unavailable`](locations.md#in-your-own-checkout) in the checkout.
+
 ## Test before you publish
 
 1. Build the project, restart it and open the shop pages.

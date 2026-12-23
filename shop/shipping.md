@@ -35,6 +35,9 @@ The last price also applies to everything heavier, so add bands up to your heavi
 | `delivery_time` | Text for the customer, for example "2 to 3 days" |
 | `pickup` | Collection without shipping costs |
 
+With [several locations](locations.md), customers choose the branch for a pickup. An order to a country that
+no shipping method reaches is refused.
+
 ## Check the result
 
 Test one supported destination and one outside the delivery area. A Swiss

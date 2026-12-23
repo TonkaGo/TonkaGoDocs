@@ -23,6 +23,8 @@ a used gift voucher to its balance. See also [Reservations](reservations.md).
 **Check payment** marks an order whose online payment does not match, for example
 because of another amount. Compare it with the payment service first.
 
+A shop with [several locations](locations.md) shows the location of each order and filters by it.
+
 ## Invoice
 
 The order email carries the invoice as PDF when **Shop → Company** has an address.

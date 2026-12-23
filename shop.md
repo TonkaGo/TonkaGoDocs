@@ -11,6 +11,8 @@ TonkaGo website. Open **Shop** in Studio and choose a section.
 ![The shop overview in Studio with open orders, sales and stock.](/screens/Shop-overview.png)
 
 - [What you can build](what-you-can-build.md) shows examples from variants to trade prices.
+- [Features on and off](features.md) fits the shop to your size, from a few products to several branches.
+- [Several locations](locations.md) gives each branch its own stock and delivery area.
 - [What customers see](storefront.md) goes through every shop page.
 - [Build your own layout](custom-layout.md) has examples with bricks, colours and templates.
 - [Build the whole shop yourself](build-your-shop.md) replaces every page from the product to the order, with your own templates and template controllers.
@@ -21,7 +23,8 @@ TonkaGo website. Open **Shop** in Studio and choose a section.
 2. For a shop outside Switzerland, set the [country and currency](payments.md#country-and-currency-of-the-shop) first.
 3. Open **Shop → Setup** as an administrator and choose **Install**. This creates the classes, folders, shop pages and mail documents in every language of the website, with standard payment, shipping and tax settings. Existing content stays as it is.
 4. Enter your address under **Shop → Company**. Invoices are then available as PDF.
-5. Add products and publish them.
+5. Open **Shop → Features** and switch off [what you do not need](features.md).
+6. Add products and publish them.
 
 The catalog appears in the navigation of the website. Its place follows the page tree in Studio.
 
