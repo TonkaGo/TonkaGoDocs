@@ -402,12 +402,13 @@ The visitor lands here after ordering and later opens the page from the mail.
     <input type="hidden" name="token" value="{{ $shop.Token }}">
     <button type="submit" class="my-button"{{ if $.Form.Preview }} disabled{{ end }}>{{ $text.Translate "Confirm order" "shop" }}</button>
   </form>
-  {{ else if and .Open (not $shop.Online) }}<p class="my-note">{{ $text.Translate "We have sent you an email. Please confirm your order with the link in it." "shop" }}</p>{{ end }}
+  {{ else if and .Open (not $shop.Online) (not $shop.MailFailed) }}<p class="my-note">{{ $text.Translate "We have sent you an email. Please confirm your order with the link in it." "shop" }}</p>{{ end }}
 
+  {{ if $shop.MailFailed }}<p class="my-note" role="status">{{ $text.Translate "Your order has been received, but the email could not be sent. You do not need to order again." "shop" }}</p>{{ end }}
   {{ if $shop.PaymentError }}<p class="my-error" role="alert">{{ $text.Translate "The payment was not completed. Please try again." "shop" }}</p>{{ end }}
   {{ with $shop.PayURL }}<a class="my-button" href="{{ . }}" rel="nofollow">{{ $text.Translate "Pay now" "shop" }}</a>{{ end }}
   {{ range $shop.Vouchers }}<p class="my-note">{{ $text.Translate "Gift voucher" "shop" }}: <code>{{ .Code }}</code> {{ .Amount }}</p>{{ end }}
-  {{ if .Held }}<p class="my-note">{{ $text.Translate "This order has personal terms. The email shows the prices." "shop" }}</p>{{ end }}
+  {{ if and .Held (not $shop.MailFailed) }}<p class="my-note">{{ $text.Translate "This order has personal terms. The email shows the prices." "shop" }}</p>{{ end }}
 
   <table>
     {{ range .Items }}<tr><td>{{ .Quantity }} × {{ .Title }}</td><td>{{ .TotalFormat }}</td></tr>{{ end }}
@@ -430,7 +431,8 @@ The visitor lands here after ordering and later opens the page from the mail.
 
 ![The order page with the number, the positions and the note.](/screens/Shop-own-order.png)
 
-Keep `CanConfirm`. Guests confirm their order here with the link from the mail. The form for a
+Keep `CanConfirm`. Guests confirm their order here with the link from the mail. `MailFailed` (from Shop
+beta.13) says that the order is stored but no mail was sent, so that nobody orders twice. The form for a
 return is in the
 [template of the bundle](https://github.com/TonkaGo/TonkaGoShop/blob/main/templates/site/documents/shop-confirm.html).
 
