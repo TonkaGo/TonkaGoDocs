@@ -8,6 +8,8 @@ Open **Shop → Gift vouchers** and choose **Add gift voucher** to issue one you
 code is generated for you. Set the amount and, if you need it, an expiry date.
 A voucher can pay for several orders until its balance is used up.
 
+![Gift vouchers with fictional codes, amount and balance.](/screens/Shop-vouchers.png)
+
 To sell vouchers, create a product of the type **voucher**. The customer
 receives one code per piece by email as soon as the order is paid.
 

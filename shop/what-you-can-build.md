@@ -1,0 +1,98 @@
+---
+sidebar_position: 1.1
+title: What you can build
+---
+
+# What you can build with the shop
+
+Every product has a type, and every rule can apply to all customers, to one
+group or to one customer. These examples combine the two. All of them work with the
+bundle as it is, unless the text says that a developer has to add something.
+
+| You want to | Use | More |
+|---|---|---|
+| Sell goods in sizes or colours | Product type **kauf** with variants | [Products](products.md) |
+| Rent out equipment | Product type **vermietung** | [Reservations](reservations.md) |
+| Sell courses, guided walks or other services | Product type **leistung** | [Below](#courses-trips-and-services) |
+| Sell gift vouchers | Product type **voucher** | [Gift vouchers](vouchers.md) |
+| Offer trade prices | Customer group, discount and payment method | [Below](#prices-for-trade-customers) |
+| Sell abroad | Countries, currencies and tax rates | [Below](#several-countries-and-currencies) |
+| Let customers collect orders | Pickup and payment on pickup | [Shipping](shipping.md) |
+| Place products in any page | Three bricks | [Below](#products-inside-your-pages) |
+
+The product types carry German keys in the product form: `kauf` is a sale,
+`vermietung` a rental and `leistung` a service.
+
+## Goods with variants
+
+Create the product with its texts, pictures and price. Add one child object for each
+size or colour. A variant takes over everything you leave empty, so it often needs
+only its own title, stock or price. The product page offers the variants for selection,
+the catalog shows the product once.
+
+With the PIM bundle you create all combinations at once. See
+[Create variants](../PIM/guide.md#create-variants).
+
+## Rental
+
+Enter a daily price and, if you like, a weekly price. Visitors choose the period and send a
+request. It blocks the period only after you have confirmed it.
+
+## Courses, trips and services
+
+A service is ordered like a product, but it has no shipping costs and cannot be returned
+through the shop. Use the stock as the number of places: with a stock of 12, the
+thirteenth place cannot be sold. Create one variant for each date, with its own stock.
+
+There is no seat plan and no calendar for participants.
+
+## Prices for trade customers
+
+1. Open the customer and enter a group, for example `trade`.
+2. Create a discount for the target **group** with the same name.
+3. Create a payment method for this group, for example invoice, and leave prepayment for everybody.
+4. Set `visible_target` on products that only this group may see.
+
+Customers see their terms after signing in. Somebody who only types a known
+email address gets an order with a warning, which disappears when the link in the mail
+is used. Do not deliver before that.
+
+A discount applies to all products. A price list for each customer is not included.
+
+## Several countries and currencies
+
+- A product, shipping method or payment method can be limited to certain countries.
+- A shipping method can have its own price for each country.
+- A currency needs an exchange rate. A fixed euro price in `price_eur` takes precedence.
+- Each country has its own standard and reduced tax rate.
+- Pages, products and mails follow the languages of the website.
+
+The rates are not updated automatically. Clarify with your tax adviser which taxes apply abroad.
+
+## Products inside your pages
+
+Editors place the bricks **shop-product-list**, **shop-add-to-cart** and **shop-cart** on any page.
+A travel report can therefore end with the matching equipment.
+
+## Your own design
+
+The shop follows the colours of the website. For a different layout, a developer puts
+a template with the same path into the project. It replaces the page of the
+bundle and survives updates. The
+[template contracts](https://github.com/TonkaGo/TonkaGoShop/blob/main/docs/contracts.md) list the available values.
+
+## Card and TWINT
+
+The shop has the complete process for online payments, but no payment service. A
+developer connects one with a contract of yours, as described in
+[Payments](payments.md#card-and-twint).
+
+## Not included
+
+- a ready connection to a payment service
+- credit notes and return labels
+- QR-IBAN with a structured reference
+- passwords for customer accounts, sign-in works by mail link
+- several independent shops in one installation
+
+[Shop overview](guide.md)

@@ -8,6 +8,15 @@ Open **Shop → Payments**. Check the display name, active state and
 eligible customer group. Customers can choose invoice, prepayment, payment
 on pickup or instalments. An active entry applies as soon as you save it.
 
+![Payment methods. Card and TWINT are not connected.](/screens/Shop-payments.png)
+
+| Method | Note |
+|---|---|
+| **Invoice** | with the Swiss QR payment part when the company has an IBAN |
+| **Prepayment** | deliver after the payment has arrived |
+| **Payment on pickup** | offered only together with a pickup |
+| **Instalments** | three monthly payments that you check yourself |
+
 ## Card and TWINT
 
 Both need a contract with a payment service. A developer

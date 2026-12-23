@@ -45,6 +45,10 @@ for f in target.glob("*/*.md"):
 (target / "Shop/guide.md").write_text(Path("shop.md").read_text())
 for guide in Path("shop").glob("*.md"):
     (target / "Shop" / guide.name).write_text(guide.read_text())
+for page in (target / "Shop").glob("*.md"):
+    for image in re.findall(r"\]\(/screens/([^)]+)\)", page.read_text()):
+        if not (Path("static/screens") / image).is_file():
+            raise ValueError(f"Missing screenshot {image} in {page.name}")
 for section, (repo, folder) in sources.items():
     src = Path("..") / folder if local else Path("sources") / repo
     if not local and src.exists():

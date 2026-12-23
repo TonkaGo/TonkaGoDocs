@@ -8,6 +8,11 @@ title: Shop overview
 The [Shop bundle](https://github.com/TonkaGo/TonkaGoShop) adds a catalog, cart, checkout, customer account, orders and rental to a
 TonkaGo website. Open **Shop** in Studio and choose a section.
 
+![The shop overview in Studio with open orders, sales and stock.](/screens/Shop-overview.png)
+
+- [What you can build](what-you-can-build.md) shows examples from variants to trade prices.
+- [What customers see](storefront.md) goes through every shop page.
+
 ## Install
 
 1. A developer adds the bundle to the project and rebuilds it. See the [installation guide](https://github.com/TonkaGo/TonkaGoShop/blob/main/README.md).
