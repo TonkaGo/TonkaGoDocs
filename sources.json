@@ -34,5 +34,9 @@
   "Forms": [
     "TonkaGoForms",
     "TonkaGoForms"
+  ],
+  "Shop": [
+    "TonkaGoShop",
+    "TonkaGoShop"
   ]
 }

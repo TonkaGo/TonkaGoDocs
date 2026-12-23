@@ -41,14 +41,6 @@ target.mkdir(exist_ok=True)
 for f in target.glob("*/*.md"):
     f.unlink()
 (target / "intro.md").write_text(Path("intro.md").read_text())
-(target / "Shop").mkdir(exist_ok=True)
-(target / "Shop/guide.md").write_text(Path("shop.md").read_text())
-for guide in Path("shop").glob("*.md"):
-    (target / "Shop" / guide.name).write_text(guide.read_text())
-for page in (target / "Shop").glob("*.md"):
-    for image in re.findall(r"\]\(/screens/([^)]+)\)", page.read_text()):
-        if not (Path("static/screens") / image).is_file():
-            raise ValueError(f"Missing screenshot {image} in {page.name}")
 for section, (repo, folder) in sources.items():
     src = Path("..") / folder if local else Path("sources") / repo
     if not local and src.exists():
@@ -118,6 +110,8 @@ for section, (repo, folder) in sources.items():
             else:
                 text+="\n\n> Screenshot pending — "+slot
         text+="\n\n[Source · "+repo+" · "+sha[:7]+"]("+root+name+")\n"
+        if path == "guide.md":
+            text = "---\nsidebar_position: 0\n---\n\n" + text
         (dest/path).write_text(text)
 for slot in set(screens) | set(figures):
     assert (target/(slot+".md")).exists(),slot

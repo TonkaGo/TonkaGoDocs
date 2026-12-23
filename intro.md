@@ -47,4 +47,4 @@ The manual and its search terms are in English.
 
 ## Extensions
 
-[AI](AI/guide.md) · [Newsletter](Newsletter/guide.md) · [PIM](PIM/guide.md) · [SEO](SEO/guide.md) · [Shop](Shop/guide.md)
+[AI](AI/guide.md) · [Forms](Forms/guide.md) · [Newsletter](Newsletter/guide.md) · [PIM](PIM/guide.md) · [SEO](SEO/guide.md) · [Shop](Shop/guide.md)
