@@ -22,7 +22,7 @@ The manual and its search terms are in English.
 
 - [Check page links and empty fields](Studio/editor-checks.md) before publishing.
 - [Plan a release](Core/scheduling.md) and [request a review](Core/notes.md).
-- [Design a form in Studio](Forms/usage.md) or [use the Go API directly](Core/forms.md).
+- [Design a form in Studio](Forms/usage.md), place it with a [brick](Forms/brick.md) or [use the Go API directly](Core/forms.md).
 
 ## Start here
 
