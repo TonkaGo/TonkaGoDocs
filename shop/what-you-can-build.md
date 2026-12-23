@@ -20,6 +20,7 @@ bundle as it is, unless the text says that a developer has to add something.
 | Let customers collect orders | Pickup and payment on pickup | [Shipping](shipping.md) |
 | Place products in any page | Three bricks | [Below](#products-inside-your-pages) |
 | Use your own design | Colours, bricks or templates | [Build your own layout](custom-layout.md) |
+| Design the whole ordering process yourself | Own templates and template controllers | [Build the whole shop yourself](build-your-shop.md) |
 
 The product types carry German keys in the product form: `kauf` is a sale,
 `vermietung` a rental and `leistung` a service.

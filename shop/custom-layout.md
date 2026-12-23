@@ -5,7 +5,7 @@ title: Build your own layout
 
 # Build your own layout
 
-There are four ways to change how the shop looks. Start with the first one that does
+There are five ways to change how the shop looks. Start with the first one that does
 what you need, because each following step gives you more code to maintain.
 
 | You want to | Do this | Needs |
@@ -14,6 +14,7 @@ what you need, because each following step gives you more code to maintain.
 | Match colours and corners | [Set CSS properties](#change-the-colours) | A few lines of CSS |
 | Show products your own way in a page | [Write a brick](#write-your-own-brick) | Template |
 | Rebuild a shop page | [Replace its template](#replace-a-shop-page) | Template |
+| Design everything from the product to the order, with your own steps, fields and logic | [Build the whole shop yourself](build-your-shop.md) | Template and, if needed, Go |
 
 The examples were tested with the demo shop. Prices, stock and tax are always
 calculated on the server, whatever your layout looks like.
@@ -120,6 +121,9 @@ You can replace these pages in the same way:
 | `shop-invoice.html` | invoice as a web page |
 
 The mails lie in `templates/site/emails/`. The layout of the PDF invoice is fixed.
+
+[Build the whole shop yourself](build-your-shop.md) has complete templates for the product, the cart,
+a checkout in steps and the order page, and shows how to extend the template controllers.
 
 For pages with a form, copy the template of the bundle and change the markup around the form.
 Keep every hidden field, the field names and the `action` values. Without `_csrf` and `cart` the

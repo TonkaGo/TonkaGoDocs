@@ -13,6 +13,7 @@ TonkaGo website. Open **Shop** in Studio and choose a section.
 - [What you can build](what-you-can-build.md) shows examples from variants to trade prices.
 - [What customers see](storefront.md) goes through every shop page.
 - [Build your own layout](custom-layout.md) has examples with bricks, colours and templates.
+- [Build the whole shop yourself](build-your-shop.md) replaces every page from the product to the order, with your own templates and template controllers.
 
 ## Install
 
@@ -40,5 +41,5 @@ Then a developer removes the bundle from the project.
 
 Grant shop administration only to trusted operators. Check access with a
 restricted account before inviting editors. Keep product editing separate
-from order and customer access. Developers find the values for their own
-templates in the [template contracts](https://github.com/TonkaGo/TonkaGoShop/blob/main/docs/contracts.md).
+from order and customer access. Developers start with
+[Build the whole shop yourself](build-your-shop.md) and find all values in the [template contracts](https://github.com/TonkaGo/TonkaGoShop/blob/main/docs/contracts.md).
