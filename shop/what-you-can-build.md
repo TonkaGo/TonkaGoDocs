@@ -82,11 +82,11 @@ The shop follows the colours of the website. You can also place products in any 
 own bricks or replace whole shop pages. [Build your own layout](custom-layout.md) shows each way with
 a tested example.
 
-## Card and TWINT
+## Online payment
 
 The shop has the complete process for online payments, but no payment service. A
 developer connects one with a contract of yours, as described in
-[Payments](payments.md#card-and-twint).
+[Payments](payments.md#online-payment).
 
 ## Not included
 

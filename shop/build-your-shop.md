@@ -621,7 +621,7 @@ appears in the language of the visitor. See
 - **Separate addresses for each step** are not included. The steps are areas of one page.
 - **Extra fields** go into the note, as in the example. The class of the order has no free fields for them.
 - **The PDF invoice** has a fixed layout. The invoice as a web page can be replaced.
-- **Card and TWINT payments** need a [payment service](payments.md) that you connect.
+- **Online payments** such as card, PayPal, iDEAL or TWINT need a [payment service](payments.md) that you connect.
 
 ## Test before you publish
 

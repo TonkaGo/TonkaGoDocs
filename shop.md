@@ -18,9 +18,10 @@ TonkaGo website. Open **Shop** in Studio and choose a section.
 ## Install
 
 1. A developer adds the bundle to the project and rebuilds it. See the [installation guide](https://github.com/TonkaGo/TonkaGoShop/blob/main/README.md).
-2. Open **Shop → Setup** as an administrator and choose **Install**. This creates the classes, folders, shop pages and mail documents in every language of the website, with standard payment, shipping and tax settings. Existing content stays as it is.
-3. Enter your address under **Shop → Company**. Invoices are then available as PDF.
-4. Add products and publish them.
+2. For a shop outside Switzerland, set the [country and currency](payments.md#country-and-currency-of-the-shop) first.
+3. Open **Shop → Setup** as an administrator and choose **Install**. This creates the classes, folders, shop pages and mail documents in every language of the website, with standard payment, shipping and tax settings. Existing content stays as it is.
+4. Enter your address under **Shop → Company**. Invoices are then available as PDF.
+5. Add products and publish them.
 
 The catalog appears in the navigation of the website. Its place follows the page tree in Studio.
 
