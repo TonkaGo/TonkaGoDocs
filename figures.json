@@ -214,5 +214,19 @@
         "caption": "Set one field for three selected products in a single step."
       }
     ]
+  },
+  "Core/maintenance": {
+    "Lock a website in the Studio": [
+      {
+        "file": "Core-maintenance.png",
+        "caption": "The lock with an expected end and the English texts. The bar at the top stays until the website is open again."
+      }
+    ],
+    "What visitors get": [
+      {
+        "file": "Core-maintenance-page.png",
+        "caption": "Visitors of the example website see the page of its own template, with the end in their time zone."
+      }
+    ]
   }
 }
