@@ -66,7 +66,7 @@ for section, (repo, folder) in sources.items():
                 if re.fullmatch(r"docs/images/[a-zA-Z0-9_-]+[.]png",image):
                     git("cat-file", "-e", "HEAD:"+image)
                     return label+"(https://raw.githubusercontent.com/TonkaGo/"+repo+"/"+sha+"/"+image+")"
-                if re.fullmatch(r"https://raw[.]githubusercontent[.]com/TonkaGo/[a-zA-Z0-9_-]+/[a-f0-9]{40}/docs/images/[a-zA-Z0-9_-]+[.]png",url):
+                if re.fullmatch(r"https://raw[.]githubusercontent[.]com/TonkaGo/[a-zA-Z0-9_-]+/(?:[a-f0-9]{40}|main)/docs/images/[a-zA-Z0-9_-]+[.]png",url):
                     return match.group()
                 return "> Screenshot pending — "+label[2:-1]
             if url.startswith(("http:", "https:", "#","mailto:")):
@@ -90,7 +90,7 @@ for section, (repo, folder) in sources.items():
                     if m[1]:
                         return link(m)
                     if m[0].lower().startswith("<img"):
-                        return "> Screenshot pending"
+                        return ""  # logo of a README
                     return m[0]
                 line=re.sub(r"`[^`\n]+`|(!?\[[^\]\n]*\])\(([^()\s]+)\)|<img\b[^>]*>",inline,line,flags=re.I)
             lines.append(line)
