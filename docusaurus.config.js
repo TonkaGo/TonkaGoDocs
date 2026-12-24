@@ -1,7 +1,7 @@
 module.exports = {
  favicon: "tonkago-96.png",
  title: "TonkaGo", tagline: "CMS documentation",
- url: "https://tonkago.github.io", baseUrl: "/TonkaGoDocs/",
+ url: "https://docs.tonkago.com", baseUrl: "/",
  trailingSlash: true, onBrokenLinks:"throw",
  markdown:{format:"md"},
  presets:[["classic",{docs:{routeBasePath:"/", sidebarPath:require.resolve("./sidebars.js")},blog:false,theme:{customCss:require.resolve("./theme.css")}}]],
