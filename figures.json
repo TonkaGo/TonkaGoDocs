@@ -62,19 +62,19 @@
     ]
   },
   "Core/editables": {
-    "Editable methods": [
+    "Overview": [
       {
         "file": "Core-field-guide.png",
         "caption": "The field guide uses text, a link and a cover image in its opening section."
       }
     ],
-    "Placement": [
+    "Text": [
       {
         "file": "Core-markers.png",
         "caption": "Use Show editables to locate named fields on a rendered page."
       }
     ],
-    "Selection": [
+    "Choices and values": [
       {
         "file": "Core-choices.png",
         "caption": "The walking guide combines a date, a distance, a checkbox and a terrain selector."
@@ -96,7 +96,7 @@
         "caption": "Edit the link text and destination independently. Here the button opens the English lake walk."
       }
     ],
-    "Presentation in the studio (editor comparison)": [
+    "Other content": [
       {
         "file": "Core-relations.png",
         "caption": "A single relation points to a route object. The list below links two documents above the gallery."

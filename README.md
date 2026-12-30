@@ -53,7 +53,7 @@ generate the production index.
 
 ## Versions
 
-The current manual tracks the beta branches. For a release, assemble from
+The current manual tracks the main branches. For a release, assemble from
 the checked-out release commits and run `npx docusaurus docs:version VERSION`.
 Review and commit the versioned docs, sidebar and versions.json together.
 The public URL remains on GitHub Pages until DNS ownership is configured.
