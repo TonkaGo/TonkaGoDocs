@@ -5,7 +5,7 @@ title: TonkaGo manual
 
 # TonkaGo CMS
 
-**0.2 beta** · Use the guides for your role. The repository links on
+**1.0 release candidate** · Use the guides for your role. The repository links on
 each page point to the exact revision used for this build.
 
 Use **Search** in the top bar or press **Ctrl+K** (**⌘K** on macOS).
@@ -35,6 +35,7 @@ The manual and its search terms are in English.
   [scheduled publishing](Core/scheduling.md) and [cron jobs](Core/cron-jobs.md).
 - [Roles and workspaces](Core/permissions.md), [deployment](Core/deployment.md)
   and [upgrades](Core/updates.md) cover operations.
+- Look up every function in the [function reference](Core/function-reference.md).
 - [Build a catalog and contact form](Core/template-cookbook.md), browse
   [template helpers](Core/template-helpers.md), configure [forms](Core/forms.md)
   and create [email templates](Core/emails.md).
