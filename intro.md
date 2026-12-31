@@ -5,7 +5,7 @@ title: TonkaGo manual
 
 # TonkaGo CMS
 
-**1.0 release candidate** · Use the guides for your role. The repository links on
+**Version 2026.12** ([version numbers](Core/versions.md)) · Use the guides for your role. The repository links on
 each page point to the exact revision used for this build.
 
 Use **Search** in the top bar or press **Ctrl+K** (**⌘K** on macOS).
