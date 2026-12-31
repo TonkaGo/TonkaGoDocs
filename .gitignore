@@ -5,3 +5,4 @@
 /sources/
 /static/*/index.html
 static/releases.json
+/static/*/*/index.html

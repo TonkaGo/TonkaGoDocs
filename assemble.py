@@ -130,6 +130,12 @@ for section in sources:
     page = Path("static") / section / "index.html"
     page.parent.mkdir(exist_ok=True)
     page.write_text(f'<!doctype html><meta charset="utf-8"><title>{section}</title><meta http-equiv="refresh" content="0;url=guide/"><a href="guide/">{section}</a>\n')
+# Pages that moved keep their old address.
+for old, new in {"Skeleton/frontend": "Core/frontend"}.items():
+    assert (target/(new+".md")).exists(), new
+    page = Path("static") / old / "index.html"
+    page.parent.mkdir(parents=True, exist_ok=True)
+    page.write_text(f'<!doctype html><meta charset="utf-8"><title>{new}</title><link rel="canonical" href="/{new}/"><meta http-equiv="refresh" content="0;url=/{new}/"><a href="/{new}/">{new}</a>\n')
 for slot in set(screens) | set(figures):
     assert (target/(slot+".md")).exists(),slot
 print(len(list(target.rglob("*.md"))),"manual pages")
