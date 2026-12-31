@@ -29,6 +29,14 @@ Every TonkaGo server reads `static/security.json` once a day at
 the version of each part that closed the last security hole. Change it only as the
 last step of [publishing a fix](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/security.md#for-maintainers-publish-a-fix).
 
+## Released versions
+
+`assemble.py` writes `static/releases.json` from the version tags of the repositories.
+Every server reads it once a day at `https://docs.tonkago.com/releases.json` and shows
+administrators when an update is available. **Never move or rename this file.** It is
+generated, so nobody edits it. The daily build picks up a new release. To announce one
+at once, start the workflow **Documentation** by hand.
+
 ## Editorial and form guides
 
 [Form builder](https://docs.tonkago.com/Forms/usage/) ·

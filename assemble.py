@@ -113,6 +113,18 @@ for section, (repo, folder) in sources.items():
         if path == "guide.md":
             text = "---\nsidebar_position: 0\n---\n\n" + text
         (dest/path).write_text(text)
+# Every server compares its versions with this list. The Go tag appears after
+# the images, so a listed version can always be installed.
+if not local:
+    releases = {}
+    for repo in sorted({repo for repo, _ in sources.values()} - {"skeleton", "TonkaGoBricks"}):
+        refs = subprocess.check_output(["git","ls-remote","--tags",f"https://github.com/TonkaGo/{repo}.git"],text=True)
+        found = re.findall(r"refs/tags/v1[.](20[0-9]{2})([0-9]{2})[.]([0-9]+)$",refs,re.M)
+        if not found:
+            raise SystemExit(f"No release of {repo}")
+        year, month, number = max(tuple(map(int, version)) for version in found)
+        releases[repo.removeprefix("TonkaGo").lower()] = f"{year}.{month}.{number}"
+    Path("static/releases.json").write_text(json.dumps(releases,indent=2)+"\n")
 # The address of a section alone opens its guide.
 for section in sources:
     page = Path("static") / section / "index.html"
