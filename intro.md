@@ -39,7 +39,7 @@ The manual and its search terms are in English.
 - [Build a catalog and contact form](Core/template-cookbook.md), browse
   [template helpers](Core/template-helpers.md), configure [forms](Core/forms.md)
   and create [email templates](Core/emails.md).
-- [Start a Vite theme with SCSS and JavaScript](Skeleton/frontend.md),
+- [Start a Vite theme with SCSS and JavaScript](Core/frontend.md),
   [build a bundle](Core/bundles.md#build-a-first-bundle), create a
   [brick](Core/bricks.md#install-a-project-brick) or try the
   [Foundation Inky example](Core/emails.md#complete-dispatch-source).
