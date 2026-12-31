@@ -31,7 +31,7 @@
     "Link language trees": [
       {
         "file": "Core-translation-status.png",
-        "caption": "The translation status lists pages that nobody has checked and translations whose source changed afterwards."
+        "caption": "The translation status lists missing translations, pages that nobody has checked and translations whose source changed afterwards. Drag a page onto a missing one to link it."
       }
     ]
   },
@@ -157,7 +157,7 @@
     "Import a file": [
       {
         "file": "PIM-import.png",
-        "caption": "The check shows which rows are new and why a row has a problem."
+        "caption": "Drop the file, then assign its columns. Columns with a known name are assigned already."
       }
     ],
     "Create variants": [
