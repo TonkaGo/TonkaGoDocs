@@ -1,6 +1,6 @@
 # TonkaGo documentation
 
-[Read the manual](https://tonkago.github.io/TonkaGoDocs/)
+[Read the manual](https://docs.tonkago.com/)
 
 This Docusaurus project assembles English Markdown from the public repositories
 listed in `sources.json`. Edit the original guide in its own repository.
@@ -22,10 +22,17 @@ The assembler checks heading names and files. Keep the three linked previews
 in `intro.md` synchronized with the manual. The delivery schedule and results
 examples use simulated browser responses without any live campaign.
 
+## Security updates
+
+Every TonkaGo server reads `static/security.json` once a day at
+`https://docs.tonkago.com/security.json`. **Never move or rename this file.** It names
+the version of each part that closed the last security hole. Change it only as the
+last step of [publishing a fix](https://github.com/TonkaGo/TonkaGoCore/blob/main/docs/security.md#for-maintainers-publish-a-fix).
+
 ## Editorial and form guides
 
-[Form builder](https://tonkago.github.io/TonkaGoDocs/Forms/usage/) ·
-[Page checks](https://tonkago.github.io/TonkaGoDocs/Studio/editor-checks/)
+[Form builder](https://docs.tonkago.com/Forms/usage/) ·
+[Page checks](https://docs.tonkago.com/Studio/editor-checks/)
 
 ![Page checks in Studio](https://raw.githubusercontent.com/TonkaGo/TonkaGoStudio/417b0993d0c3fc814eb91e0d86141c158634d5ac/docs/images/page-quality.png)
 
